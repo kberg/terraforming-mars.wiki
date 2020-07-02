@@ -1,1 +1,14 @@
-This page will be about new features and recent bug fixes in human readable form.
+## 02 July 2020
+
+* Fix bug where Experimental Forest incorrectly triggered Greens ruling policy
+* Auto assign an available color if players pick duplicate colors
+
+## 01 July 2020
+
+* Add game option to set number of rounds of initial draft
+
+## 30 June 2020
+
+* Update Russian translations for Colonies cards
+* Add optional one-time alert when Mars is terraformed
+* Fix bug when Stratospheric Birds is played with Dirigibles
