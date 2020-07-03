@@ -1,3 +1,7 @@
+## 03 July 2020
+
+* Optimize JSON to improve performance and load time
+
 ## 02 July 2020
 
 * Fix bug where Experimental Forest incorrectly triggered Greens ruling policy
