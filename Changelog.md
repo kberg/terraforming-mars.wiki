@@ -1,3 +1,9 @@
+## 05 July 2020
+
+* Fix bug where Mars First ruling policy incorrectly triggered on World Government terraforming
+* Fix incorrect images for Desert Settler and Estate Dealer awards
+* Fix typo of M$ on some Global Events
+
 ## 03 July 2020
 
 * Optimize JSON to improve performance and load time
