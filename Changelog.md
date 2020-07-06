@@ -2,6 +2,9 @@
 
 * Fix SSL issue with local server setup
 * Add custom tile for Capital city
+* Fix bug where wild tags incorrectly counted for Turmoil ruling party bonuses
+* Fix bug with Pristar's ability not working correctly when Reds party is ruling
+* Fix bug where cards discarded in initial research phase did not enter discard pile
 
 ## 05 July 2020
 
