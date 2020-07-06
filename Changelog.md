@@ -1,3 +1,8 @@
+## 06 July 2020
+
+* Fix SSL issue with local server setup
+* Add custom tile for Capital city
+
 ## 05 July 2020
 
 * Fix bug where Mars First ruling policy incorrectly triggered on World Government terraforming
