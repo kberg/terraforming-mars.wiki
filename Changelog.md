@@ -1,5 +1,8 @@
 ## 08 July 2020
 
+* Add Big Box promo cards
+* Add logs to indicate quantity of resources gained from Colony trades
+* Skip player selection for production decrease if there is only 1 choice
 * Fix bug with Market Manipulation when there is only one active colony
 
 ## 07 July 2020
