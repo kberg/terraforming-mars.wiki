@@ -1,3 +1,7 @@
+## 08 July 2020
+
+* Fix bug with Market Manipulation when there is only one active colony
+
 ## 07 July 2020
 
 * Make removing plants optional when playing cards that can remove plants
