@@ -1,3 +1,10 @@
+## 09 July 2020
+
+* Add logs for Big Box promo cards
+* Fix bug where Cultural Metropolis could be played without having 2 delegates
+* Fix bug where Red Tourism Wave did not count adjacent empty ocean spaces
+* Fix missing display of -4 MC effect for Pharmacy Union
+
 ## 08 July 2020
 
 * Add Big Box promo cards
