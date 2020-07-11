@@ -1,3 +1,12 @@
+## 12 July 2020
+
+* Fix incorrect log for Mohole Lake
+* Fix bug where Robotic Workforce could not copy eligible Big Box promo cards
+
+## 11 July 2020
+
+* Remove unnecessary click for Astrodrill
+
 ## 09 July 2020
 
 * Add logs for Big Box promo cards
