@@ -2,6 +2,7 @@
 
 * Fix incorrect log for Mohole Lake
 * Fix bug where Robotic Workforce could not copy eligible Big Box promo cards
+* Fix bug where Galilean Waystation did not count player's own wild tags
 
 ## 11 July 2020
 
