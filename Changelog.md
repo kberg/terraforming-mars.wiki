@@ -1,3 +1,7 @@
+## 13 July 2020
+
+* Fix bug where Pharmacy Union incorrectly removed 4 MC from the player playing microbe tag(s)
+
 ## 12 July 2020
 
 * Fix incorrect log for Mohole Lake
