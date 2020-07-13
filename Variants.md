@@ -31,7 +31,7 @@ Adds all official promo cards to the game. Includes:
 
 ## Unofficial Variants
 ### Initial Draft
-Adds a draft mechanic to the 10 cards in the initial Research phase. Players pick one card and pass the rest clockwise, repeating this process until they receive back the remainder of their initial cards.
+Adds a draft mechanic to the 10 cards in the initial Research phase. Players pick one card and pass the rest clockwise, repeating this process n times.
 ### Random Milestones and Awards
 Picks 5 milestones and awards at random (6 if playing with Venus Next expansion).
 
