@@ -1,6 +1,7 @@
 ## 13 July 2020
 
 * Fix bug where Pharmacy Union incorrectly removed 4 MC from the player playing microbe tag(s)
+* Fix bug where some cards that placed special tiles could be played without any spaces available
 
 ## 12 July 2020
 
