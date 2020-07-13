@@ -9,6 +9,15 @@
 * Prelude
 * Colonies
 * Turmoil
+### Promo Cards
+Adds all official promo cards to the game. Includes:
+* [Small Asteroid](https://boardgamegeek.com/boardgame/202825/terraforming-mars-small-asteroid-promo-card)
+* [Penguins](https://boardgamegeek.com/boardgame/230241/terraforming-mars-penguins-promo-card)
+* [Snow Algae](https://boardgamegeek.com/boardgame/226297/terraforming-mars-snow-algae-promo-card)
+* [Self-Replicating Robots](https://boardgamegeek.com/boardgame/230123/terraforming-mars-self-replicating-robots-promo-ca)
+* [BGG User-created Corporations](https://boardgamegeek.com/boardgame/241497/terraforming-mars-bgg-user-created-corporation-pac)
+* [Turmoil promos](https://boardgamegeek.com/boardgame/279345/terraforming-mars-turmoil-promos)
+* [Big Box promos](https://boardgamegeek.com/boardgame/312319/terraforming-mars-big-box-promo-pack)
 
 ## Official Variants
 ### Beginner Corporation
@@ -19,15 +28,6 @@ During the Research phase, players select cards one at a time and pass the remai
 At the end of each generation, the active player raises a global parameter of his/her choice, without gaining any TR or bonuses from this action.
 ### TR Solo Mode
 Win by achieving a Terraform Rating of 63 by game end, instead of the default goal of completing all global parameters.
-### Promo Cards
-Adds all official promo cards to the game. Includes:
-* [Small Asteroid](https://boardgamegeek.com/boardgame/202825/terraforming-mars-small-asteroid-promo-card)
-* [Penguins](https://boardgamegeek.com/boardgame/230241/terraforming-mars-penguins-promo-card)
-* [Snow Algae](https://boardgamegeek.com/boardgame/226297/terraforming-mars-snow-algae-promo-card)
-* [Self-Replicating Robots](https://boardgamegeek.com/boardgame/230123/terraforming-mars-self-replicating-robots-promo-ca)
-* [BGG User-created Corporations](https://boardgamegeek.com/boardgame/241497/terraforming-mars-bgg-user-created-corporation-pac)
-* [Turmoil promos](https://boardgamegeek.com/boardgame/279345/terraforming-mars-turmoil-promos)
-* [Big Box promos](https://boardgamegeek.com/boardgame/312319/terraforming-mars-big-box-promo-pack)
 
 ## Unofficial Variants
 ### Initial Draft
