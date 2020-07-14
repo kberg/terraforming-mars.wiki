@@ -1,3 +1,7 @@
+## 14 July 2020
+
+* Add tooltips for game options
+
 ## 13 July 2020
 
 * Fix bug where Pharmacy Union incorrectly removed 4 MC from the player playing microbe tag(s)
