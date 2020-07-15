@@ -1,6 +1,7 @@
 ## 15 July 2020
 
 * Add missing Turmoil card Political Alliance
+* Clearer wording for Diversity Support card
 
 ## 14 July 2020
 
