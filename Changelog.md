@@ -1,3 +1,8 @@
+## 16 July 2020
+
+* Fix bug where Helion player could not modify MC amount when paying for cards during Research phase
+* Fix bug where Helion's heat incorrectly converted to MC if player overpaid with heat during Research phase
+
 ## 15 July 2020
 
 * Add missing Turmoil card Political Alliance
