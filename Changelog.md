@@ -2,6 +2,7 @@
 
 * Add missing Turmoil card Political Alliance
 * Clearer wording for Diversity Support card
+* Fix bug where Tactician incorrectly counted Event cards with requirements
 
 ## 14 July 2020
 
