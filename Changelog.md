@@ -1,5 +1,6 @@
 ## 17 July 2020
 
+* Allow Self-Replicating Robots to store and act on multiple cards
 * Log actions for Business Network and Inventor's Guild
 * Add game option to remove Venus milestone and award from Venus games
 * Reveal corporations in player order so that revealed corporations' effects can be triggered
@@ -8,6 +9,7 @@
 * Fix bug where players could raise TR without paying when Reds are ruling party
 * Fix bug where Nitrite Reducing Bacteria did not trigger effect of Topsoil Contract
 * Fix bug where Community Services did not count corporation wild tags
+* Fix bug where Cutting Edge Technology incorrectly discounted cards that raise TR when played
 
 
 ## 16 July 2020
