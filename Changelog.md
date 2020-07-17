@@ -5,7 +5,7 @@
 * Add game option to remove Venus milestone and award from Venus games
 * Reveal corporations in player order so that revealed corporations' effects can be triggered
 * Update logic for Robotic Workforce and add missing eligible cards
-* Fix incorrect draw and discard sequence for Pluto colony bonus when a player has multiple colonies
+* Fix incorrect draw/discard sequence for Pluto colony bonus when a player has multiple colonies
 * Fix bug where players could raise TR without paying when Reds are ruling party
 * Fix bug where Nitrite Reducing Bacteria did not trigger effect of Topsoil Contract
 * Fix bug where Community Services did not count corporation wild tags
