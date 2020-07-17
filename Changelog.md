@@ -1,3 +1,10 @@
+## 17 July 2020
+
+* Log actions for Business Network and Inventor's Guild
+* Add game option to remove Venus milestone and award from Venus games
+* Fix incorrect triggering of Pluto colony bonus draw and discard sequence for a player with multiple colonies
+* Fix bug where players could raise TR without paying when Reds are ruling party
+
 ## 16 July 2020
 
 * Fix bug where Helion player could not modify MC amount when paying for cards during Research phase
