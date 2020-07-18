@@ -10,7 +10,7 @@
 * Fix bug where Nitrite Reducing Bacteria did not trigger effect of Topsoil Contract
 * Fix bug where Community Services did not count corporation wild tags
 * Fix bug where Cutting Edge Technology incorrectly discounted cards that raise TR when played
-
+* Fix bug where some cards incorrectly counted for Tactician milestone
 
 ## 16 July 2020
 
