@@ -4,7 +4,7 @@
 * Fix bug where Project Inspection could not copy corporation card actions
 * Fix bug where Comet Aiming did not remove a titanium resource when there were multiple target cards
 * Fix bug where Comet Aiming allowed spending of asteroid resource even after oceans were maxed
-* Fix bug where player could get negative MC by always being allowed to buy 4 cards during Research phase
+* Fix bug where player could get negative MC by always being able to buy 4 cards during Research phase
 * Fix issues with game log display and Tactician
 
 ## 18 July 2020
