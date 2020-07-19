@@ -1,16 +1,29 @@
-## 17 July 2020
+## 19 July 2020
+
+* Fix bug with Self-Replicating Robots target cards being unplayable on reload
+* Fix bug where Project Inspection could not copy corporation card actions
+* Fix bug where Comet Aiming did not remove a titanium resource when there were multiple target cards
+* Fix bug where Comet Aiming allowed spending of asteroid resource even after oceans were maxed
+* Fix bug where player could get negative MC by always being allowed to buy 4 cards during Research phase
+* Fix issues with game log display and Tactician
+
+## 18 July 2020
 
 * Allow Self-Replicating Robots to store and act on multiple cards
-* Log actions for Business Network and Inventor's Guild
-* Add game option to remove Venus milestone and award from Venus games
 * Reveal corporations in player order so that revealed corporations' effects can be triggered
 * Update logic for Robotic Workforce and add missing eligible cards
+* Fix bug where Cutting Edge Technology incorrectly discounted cards that raise TR when played
+* Fix bug where some cards incorrectly counted for Tactician milestone
+* Improve wording for Freyja Biodomes
+
+## 17 July 2020
+
+* Log actions for Business Network and Inventor's Guild
+* Add game option to remove Venus milestone and award from Venus games
 * Fix incorrect draw/discard sequence for Pluto colony bonus when a player has multiple colonies
 * Fix bug where players could raise TR without paying when Reds are ruling party
 * Fix bug where Nitrite Reducing Bacteria did not trigger effect of Topsoil Contract
 * Fix bug where Community Services did not count corporation wild tags
-* Fix bug where Cutting Edge Technology incorrectly discounted cards that raise TR when played
-* Fix bug where some cards incorrectly counted for Tactician milestone
 
 ## 16 July 2020
 
