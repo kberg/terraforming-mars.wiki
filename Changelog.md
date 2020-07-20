@@ -1,6 +1,8 @@
 ## 20 July 2020
 
+* Enforce Reds ruling policy tax and disallow payment using steel or titanium
 * Fix bug where Saturn Surfing appears in wrong deck
+* Fix double counting of Reds tax for Aquifer Pumping action
 
 ## 19 July 2020
 
