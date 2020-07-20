@@ -1,3 +1,7 @@
+## 20 July 2020
+
+* Fix bug where Saturn Surfing appears in wrong deck
+
 ## 19 July 2020
 
 * Fix bug with Self-Replicating Robots target cards being unplayable on reload
