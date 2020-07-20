@@ -1,3 +1,8 @@
+## 21 July 2020
+
+* Populate custom corporation list based on selected expansions
+* Fix bug where Mud Slides global event incorrectly deducted 4 MC for adjacent empty ocean spaces
+
 ## 20 July 2020
 
 * Enforce Reds ruling policy tax and disallow payment using steel or titanium
