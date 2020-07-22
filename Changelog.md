@@ -1,6 +1,7 @@
 ## 22 July 2020
 
-* Fix bug with applying Reds tax for some cards
+* Fix incorrect application of Reds tax for some cards
+* Fix bug where Global Events could still reduce global parameters even after they were maxed out
 
 ## 21 July 2020
 
