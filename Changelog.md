@@ -1,3 +1,7 @@
+## 22 July 2020
+
+* Fix bug with applying Reds tax for some cards
+
 ## 21 July 2020
 
 * Populate custom corporation list based on selected expansions
