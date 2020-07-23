@@ -1,6 +1,8 @@
 ## 23 July 2020
 
+* Implement feature to randomly shuffle board tiles
 * Add player scores for milestones and awards
+* Add missing cards Cultural Metropolis and Parliament Hall to Robotic Workforce
 * Fix bug with Local Heat Trapping where it could be played by Helion without having 5 heat
 
 ## 22 July 2020
