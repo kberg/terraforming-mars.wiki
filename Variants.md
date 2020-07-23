@@ -34,6 +34,8 @@ Win by achieving a Terraform Rating of 63 by game end, instead of the default go
 Adds a draft mechanic to the 10 cards in the initial Research phase. Players pick one card and pass the rest clockwise, repeating this process n times.
 ### Random Milestones and Awards
 Picks 5 milestones and awards at random (6 if playing with Venus Next expansion).
+### Randomize board tiles
+Shuffles all available tiles to generate a dynamic board. Noctis City and volcanic areas will always remain as land areas.
 
 ## Custom Game Options
 ### Custom Corporation List
