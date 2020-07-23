@@ -1,3 +1,8 @@
+## 23 July 2020
+
+* Add player scores for milestones and awards
+* Fix bug with Local Heat Trapping where it could be played by Helion without having 5 heat
+
 ## 22 July 2020
 
 * Fix incorrect application of Reds tax for some cards
