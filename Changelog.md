@@ -1,3 +1,7 @@
+## 24 July 2020
+
+* Fix bug with wild tag counting thrice for Luxury Foods
+
 ## 23 July 2020
 
 * Implement feature to randomly shuffle board tiles
