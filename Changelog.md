@@ -1,5 +1,8 @@
 ## 24 July 2020
 
+* Add support for Chinese language
+* Show number of resources on cards when player is selecting action target
+* Improve UI for milestones and awards player scores
 * Fix bug with wild tag counting thrice for Luxury Foods
 
 ## 23 July 2020
