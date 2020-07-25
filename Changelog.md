@@ -1,3 +1,7 @@
+## 25 July 2020
+
+* Fix bug with Industrial Center where Helion is forced to spend MC instead of heat
+
 ## 24 July 2020
 
 * Add support for Chinese language
