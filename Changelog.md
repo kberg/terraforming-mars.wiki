@@ -1,5 +1,7 @@
 ## 25 July 2020
 
+* Fix bug where Excentric is sometimes not awarded at game end
+* Fix bug where Beginner corp did not receive starting productions without Corporate Era
 * Fix bug with Industrial Center where Helion is forced to spend MC instead of heat
 
 ## 24 July 2020
