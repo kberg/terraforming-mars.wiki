@@ -1,11 +1,14 @@
-## 25 July 2020
+## 26 July 2020
 
 * Add missing Global Event card Microgravity Health Problems
 * Implement correct corporation actions for Astrodrill
+* Fix bug where Corrosive Rain and Cloud Societies incorrectly appeared in non-Colonies games
+
+## 25 July 2020
+
 * Fix bug where Excentric is sometimes not awarded at game end
 * Fix bug where Beginner corp did not receive starting productions without Corporate Era
 * Fix bug with Industrial Center where Helion is forced to spend MC instead of heat
-* Fix bug where Corrosive Rain and Cloud Societies incorrectly appeared in non-Colonies games
 
 ## 24 July 2020
 
