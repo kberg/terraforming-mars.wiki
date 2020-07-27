@@ -1,3 +1,9 @@
+## 27 July 2020
+
+* Improve UI for milestones and awards
+* Don't gray out award stats after funding
+* Fix bug where discounts were not applied when checking card playability while Reds are ruling
+
 ## 26 July 2020
 
 * Add missing Global Event card Microgravity Health Problems
