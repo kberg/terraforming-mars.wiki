@@ -1,3 +1,7 @@
+## 28 July 2020
+
+* Add preferences option to hide non-blue cards
+
 ## 27 July 2020
 
 * Improve UI for milestones and awards
