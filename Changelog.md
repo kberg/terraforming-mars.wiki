@@ -1,6 +1,7 @@
 ## 28 July 2020
 
 * Add preferences option to hide non-blue cards
+* Fix bug where Desert Settler and Estate Dealer descriptions are not shown
 
 ## 27 July 2020
 
