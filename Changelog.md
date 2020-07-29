@@ -1,3 +1,7 @@
+## 29 July 2020
+
+* Fix bug where neutral cities could incorrectly spawn next to each other in solo mode
+
 ## 28 July 2020
 
 * Add preferences option to hide non-blue cards
