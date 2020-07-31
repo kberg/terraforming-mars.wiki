@@ -1,6 +1,7 @@
 ## 31 July 2020
 
 * Disable Beginner corporation if Initial Draft or any expansion is selected
+* Fix typo in Astrodrill corporation action text
 
 ## 29 July 2020
 
