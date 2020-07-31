@@ -1,3 +1,7 @@
+## 31 July 2020
+
+* Disable Beginner corporation if Initial Draft or any expansion is selected
+
 ## 29 July 2020
 
 * Fix bug where app could become unresponsive due to infinite loops
