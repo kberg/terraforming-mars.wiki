@@ -1,3 +1,8 @@
+## 1 August 2020
+
+* Fix incorrect display name for Snow Cover global event
+* Fix bug where Reds ruling bonus was not awarded when having 20 TR in solo mode
+
 ## 31 July 2020
 
 * Disable Beginner corporation if Initial Draft or any expansion is selected
