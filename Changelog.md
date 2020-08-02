@@ -1,6 +1,7 @@
 ## 2 August 2020
 
 * Display dynamic target score at game end based on player's actual score
+* Fix alignment issue for Restricted area tile icon display
 * Fix an exploit where Imported Nitrogen could give unlimited microbes
 
 ## 1 August 2020
