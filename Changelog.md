@@ -1,3 +1,7 @@
+## 4 August 2020
+
+* Fix bug where completed games could not be replayed
+
 ## 3 August 2020
 
 * Add link to return to main page on game end screen
