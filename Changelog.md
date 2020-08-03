@@ -1,5 +1,6 @@
 ## 3 August 2020
 
+* Add link to return to main page on game end screen
 * Fix bug where Helion could not spend heat to pay for Hellas bonus ocean
 
 ## 2 August 2020
