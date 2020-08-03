@@ -1,6 +1,6 @@
 ## 4 August 2020
 
-* Fix bug where completed games could not be replayed
+* Fix bug where completed games could not be replayed via "Set predefined game"
 
 ## 3 August 2020
 
