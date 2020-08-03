@@ -1,3 +1,7 @@
+## 3 August 2020
+
+* Fix bug where Helion could not spend heat to pay for Hellas bonus ocean
+
 ## 2 August 2020
 
 * Display dynamic target score at game end based on player's actual score
