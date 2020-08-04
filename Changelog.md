@@ -1,5 +1,7 @@
 ## 4 August 2020
 
+* Add game log to indicate exact location of tile placements
+* Disable Beginner corp selection if any expansion or initial draft is selected
 * Fix bug where completed games could not be replayed via "Set predefined game"
 * Fix bug where tile could be placed on Hellas bonus ocean space when player could not afford to pay 6 MC
 
