@@ -1,3 +1,8 @@
+## 5 August 2020
+
+* Add missing game log for Factorum's drawn building card
+* Fix bug where Crash Site Cleanup was not playable in solo mode after removing neutral opponent's plants
+
 ## 4 August 2020
 
 * Add game log to indicate exact location of tile placements
