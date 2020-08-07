@@ -1,3 +1,7 @@
+## 7 August 2020
+
+* Store results of completed games
+
 ## 5 August 2020
 
 * Add missing game log for Factorum's drawn building card
