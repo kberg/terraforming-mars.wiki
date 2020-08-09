@@ -44,7 +44,7 @@ Include or exclude specific corporations from a game.
 Shuffle player order and randomly pick the first player.
 ### Show Real-time VP
 Display real-time total score for other players.
-### Show Player Tag Overview
+### Tag Overview
 Display tags count for each player.
 ### Custom Starting Corporations Count
 Set the number of starting corporations dealt to each player.
