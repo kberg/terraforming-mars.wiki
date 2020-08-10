@@ -1,3 +1,8 @@
+## 10 August 2020
+
+* Implement feature to prevent overpayment of any resources
+* Fix bug where "Set predefined game" button was not properly toggled off
+
 ## 7 August 2020
 
 * Store results of completed games
