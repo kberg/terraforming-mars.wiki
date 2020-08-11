@@ -1,5 +1,6 @@
 ## 11 August 2020
 
+* Auto select target for Floater Technology if only one possible choice
 * Improve UI for showing current global parameter level
 * Show 26 TR instead of 35 TR as Terraformer milestone requirement when Turmoil expansion enabled
 
