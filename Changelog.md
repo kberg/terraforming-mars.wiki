@@ -1,3 +1,7 @@
+## 11 August 2020
+
+* Improve UI for showing current global parameter level
+
 ## 10 August 2020
 
 * Implement feature to prevent overpayment of any resources
