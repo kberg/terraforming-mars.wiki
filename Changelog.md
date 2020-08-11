@@ -1,6 +1,7 @@
 ## 11 August 2020
 
 * Improve UI for showing current global parameter level
+* Show 26 TR instead of 35 TR as Terraformer milestone requirement when Turmoil expansion enabled
 
 ## 10 August 2020
 
