@@ -3,7 +3,7 @@
 2. [Sign up](https://signup.heroku.com) for a free Heroku account
 3. Install [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) on your Terminal
 4. `cd` to the location where you want to put the TM web app folder
-5. `git clone [https://github.com/bafolts/terraforming-mars.git](https://github.com/bafolts/terraforming-mars.git)`
+5. `git clone https://github.com/bafolts/terraforming-mars.git`
 6. `cd terraforming-mars`
 7. `heroku login`
 8. Enter your Heroku credentials
@@ -28,12 +28,4 @@ The free Heroku server falls asleep after 20-30 minutes of inactivity. You can s
 
 # Screenshots:
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/55aba742-cd77-41cc-b580-7ef548de1003/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/55aba742-cd77-41cc-b580-7ef548de1003/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d1a9642-65c2-4ee7-8562-5596aabf299a/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6d1a9642-65c2-4ee7-8562-5596aabf299a/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e1aab080-8e87-4148-a031-4cf56e7636fb/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e1aab080-8e87-4148-a031-4cf56e7636fb/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/731524d7-b069-41aa-baba-44871bd5bbdc/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/731524d7-b069-41aa-baba-44871bd5bbdc/Untitled.png)
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8a735638-aed2-4447-9a28-312a121924a7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8a735638-aed2-4447-9a28-312a121924a7/Untitled.png)
+![https://imgur.com/a/zKJgNHO](https://imgur.com/a/zKJgNHO)
