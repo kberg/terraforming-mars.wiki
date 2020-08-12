@@ -27,5 +27,17 @@ The free Heroku server falls asleep after 20-30 minutes of inactivity. You can s
 7. Copy the text `postgres://...` from the text field next to DATABASE_URL to the one below next to POSTGRES_HOST.
 
 # Screenshots:
+#### Click "Configure Add-ons" from the Heroku app running your TM server
+![https://imgur.com/a/zKJgNHO](https://i.imgur.com/4TtOIfs.png)
 
-![https://imgur.com/a/zKJgNHO](https://imgur.com/a/zKJgNHO)
+#### Search for and select Heroku Postgres
+![https://imgur.com/a/zKJgNHO](https://i.imgur.com/dyMRwl4.png)
+
+#### Go to Settings of your app
+![https://imgur.com/a/zKJgNHO](https://i.imgur.com/wvqZ48e.png)
+
+#### Click "Reveal Config Vars"
+![https://imgur.com/a/zKJgNHO](https://i.imgur.com/v09tDzX.png)
+
+#### Copy the line next to DATABASE URL to the line below next POSTGRES_HOST
+![https://imgur.com/a/zKJgNHO](https://i.imgur.com/ZR2Gvio.png)
