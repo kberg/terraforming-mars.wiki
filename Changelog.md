@@ -1,3 +1,9 @@
+## 12 August 2020
+
+* Add instructions for [Heroku setup](https://github.com/bafolts/terraforming-mars/wiki/Heroku-Setup)
+* Fix display for ocean count during pre-game
+* Fix UI issue for smaller cards incorrectly enlarging on click
+
 ## 11 August 2020
 
 * Auto select target for Floater Technology if only one possible choice
