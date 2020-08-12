@@ -24,7 +24,7 @@ Adds all official promo cards to the game. Includes:
 Start with 42 MC and immediately receive 10 cards in hand, without having to pay for any cards during the initial Research phase.
 ### Draft
 During the Research phase, players select cards one at a time and pass the remaining cards clockwise (during even generations) or anti-clockwise (during odd generations), before deciding how many cards to purchase.
-### Solar Phase
+### World Government Terraforming
 At the end of each generation, the active player raises a global parameter of his/her choice, without gaining any TR or bonuses from this action.
 ### TR Solo Mode
 Win by achieving a Terraform Rating of 63 by game end, instead of the default goal of completing all global parameters.
