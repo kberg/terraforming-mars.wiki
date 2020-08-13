@@ -1,3 +1,7 @@
+## 13 August 2020
+
+* Fix bug where player could reach negative MC by raising temperature or oxygen while Reds were ruling
+
 ## 12 August 2020
 
 * Add instructions for [Heroku setup](https://github.com/bafolts/terraforming-mars/wiki/Heroku-Setup)
