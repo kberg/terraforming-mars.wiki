@@ -1,5 +1,6 @@
 ## 13 August 2020
 
+* Add link to Discord on start screen
 * Fix bug where player could reach negative MC by raising temperature or oxygen while Reds were ruling
 
 ## 12 August 2020
