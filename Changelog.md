@@ -1,3 +1,7 @@
+## 14 August 2020
+
+* Fix bug where Mons Insurance incorrectly paid out when a player removed their own resources
+
 ## 13 August 2020
 
 * Add link to Discord on start screen
