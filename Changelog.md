@@ -1,5 +1,10 @@
 ## 14 August 2020
 
+* Fix issue with colony trade fleets all having the same colour
+* Improve Titan Shuttles to act automatically if there is only one option
+
+## 14 August 2020
+
 * Fix bug where Mons Insurance incorrectly paid out when a player removed their own resources
 
 ## 13 August 2020
