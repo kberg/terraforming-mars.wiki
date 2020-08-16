@@ -1,5 +1,7 @@
 ## 15 August 2020
 
+* Fix incorrect Earth Office and Teractor discount for Luna Governor
+* Fix incorrect label when claiming milestones
 * Fix issue with colony trade fleets all having the same colour
 * Fix issue with missing text on button for Power Plant standard project
 * Improve Titan Shuttles to act automatically if there is only one option
