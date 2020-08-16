@@ -1,6 +1,7 @@
-## 14 August 2020
+## 15 August 2020
 
 * Fix issue with colony trade fleets all having the same colour
+* Fix issue with missing text on button for Power Plant standard project
 * Improve Titan Shuttles to act automatically if there is only one option
 
 ## 14 August 2020
