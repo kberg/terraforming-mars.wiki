@@ -1,3 +1,8 @@
+## 17 August 2020
+
+* Fix iconography for Search For Life
+* Improve ordering of log messages when trading with colonies
+
 ## 15 August 2020
 
 * Fix incorrect Earth Office and Teractor discount for Luna Governor
