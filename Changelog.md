@@ -1,6 +1,7 @@
 ## 17 August 2020
 
 * Fix iconography for Search For Life
+* Fix bug where Mining Guild incorrectly receives steel production bonus from WGT phase
 * Improve ordering of log messages when trading with colonies
 
 ## 15 August 2020
