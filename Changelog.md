@@ -1,6 +1,9 @@
 ## 17 August 2020
 
+* Update button labels for discard actions and Utopia Invest action
 * Fix iconography for Search For Life
+* Fix start screen background on big screens
+* Fix bug where Splice's effect only triggered once for Pharmacy Union's two microbe tags
 * Fix bug where Mining Guild incorrectly receives steel production bonus from WGT phase
 * Improve ordering of log messages when trading with colonies
 
