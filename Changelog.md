@@ -1,6 +1,8 @@
 ## 18 August 2020
 
-* Implement player TR handicap option
+* Implement feature to customise selected Colonies for games
+* Implement player TR boost (handicap) option
+* Fix issue where player received placement bonus before paying for Aquifer Pumping action
 
 ## 17 August 2020
 
