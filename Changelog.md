@@ -1,3 +1,7 @@
+## 18 August 2020
+
+* Implement player TR handicap option
+
 ## 17 August 2020
 
 * Update button labels for discard actions and Utopia Invest action
