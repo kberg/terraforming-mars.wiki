@@ -48,6 +48,8 @@ Display real-time total score for other players.
 Display tags count for each player.
 ### Custom Starting Corporations Count
 Set the number of starting corporations dealt to each player.
+### TR Handicap
+Give player(s) additional starting TR as a game handicap.
 ### Allow Undo
 Enable players to undo their first move of each turn (requires refresh).
 ### Set Predefined Game
