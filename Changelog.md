@@ -1,3 +1,7 @@
+## 19 August 2020
+
+* Update UI for homepage
+
 ## 18 August 2020
 
 * Implement feature to customise selected Colonies for games
