@@ -1,3 +1,7 @@
+## 20 August 2020
+
+* Fix bug where Reds tax was incorrectly added to SP greenery cost even after oxygen level is maxed
+
 ## 19 August 2020
 
 * Update UI for homepage
