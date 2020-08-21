@@ -2,6 +2,7 @@
 
 * Implement feature to show player tags overview grid
 * Add option to display corporation name below player name in player box
+* Add logs for Martian Rails and Power Infrastructure
 
 ## 20 August 2020
 
