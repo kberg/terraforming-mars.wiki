@@ -1,3 +1,8 @@
+## 21 August 2020
+
+* Implement feature to show player tags overview grid
+* Add option to display corporation name below player name in player box
+
 ## 20 August 2020
 
 * Fix bug where Reds tax was incorrectly added to SP greenery cost even after oxygen level is maxed
