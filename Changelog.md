@@ -1,3 +1,7 @@
+## 22 August 2020
+
+* Implement functionality to pin a player's details
+
 ## 21 August 2020
 
 * Implement feature to show player tags overview grid
