@@ -1,3 +1,7 @@
+## 23 August 2020
+
+* Fix incorrect label for Thermophiles action
+
 ## 22 August 2020
 
 * Implement functionality to pin a player's details
