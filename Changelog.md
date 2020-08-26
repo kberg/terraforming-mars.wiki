@@ -1,3 +1,7 @@
+## 24 August 2020
+
+* Fix bug where Atmoscoop incorrectly raised temperature by default in some scenarios
+
 ## 23 August 2020
 
 * Fix incorrect label for Thermophiles action
