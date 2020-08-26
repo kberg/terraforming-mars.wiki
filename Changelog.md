@@ -1,3 +1,8 @@
+## 26 August 2020
+
+* Fix issue where the positions of Kelvinists and Greens were swapped on Turmoil board
+* Fix bug where floaters and microbes were not counted when checking card playability while Reds are ruling
+
 ## 24 August 2020
 
 * Fix bug where Atmoscoop incorrectly raised temperature by default in some scenarios
