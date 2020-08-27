@@ -1,6 +1,8 @@
 ## 27 August 2020
 
+* Make colony track increase from card effects optional for Europa
 * Fix typo in log for Titan Shuttles action
+* Fix bug where Mons Insurance paid out when a player removed their own resources
 
 ## 26 August 2020
 
