@@ -1,5 +1,6 @@
 ## 27 August 2020
 
+* Implement Initial Draft for Preludes
 * Implement 5 x 5 initial draft mechanism
 * Make colony track increase from card effects optional for Europa
 * Fix typo in log for Titan Shuttles action
