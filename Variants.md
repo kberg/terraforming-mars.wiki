@@ -31,7 +31,8 @@ Win by achieving a Terraform Rating of 63 by game end, instead of the default go
 
 ## Unofficial Variants
 ### Initial Draft
-Adds a draft mechanic to the 10 cards in the initial Research phase. Players pick one card and pass the rest clockwise, repeating this process n times.
+Adds a draft mechanic for starting cards. Choose 1 project cards among 5 and pass the rest to the player on your left. Then 1 project cards among 4 and pass the rest to the player on your left. Same process with another 5 project cards but pass to the player on your right.
+If prelude option is activated, choose 1 prelude card among 4 and pass the rest to the player on your left. Then 1 prelude card among 3 and pass the rest to the player on your left. Repeat.
 ### Random Milestones and Awards
 Picks 5 milestones and awards at random (6 if playing with Venus Next expansion).
 ### Randomize board tiles
