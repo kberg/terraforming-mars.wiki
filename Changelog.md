@@ -1,3 +1,7 @@
+## 27 August 2020
+
+* Fix typo in log for Titan Shuttles action
+
 ## 26 August 2020
 
 * Fix issue where the positions of Kelvinists and Greens were swapped on Turmoil board
