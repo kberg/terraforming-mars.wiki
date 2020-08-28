@@ -1,3 +1,7 @@
+## 28 August 2020
+
+* Add game option for fast mode
+
 ## 27 August 2020
 
 * Implement Initial Draft for Preludes
