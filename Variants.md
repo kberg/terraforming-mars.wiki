@@ -52,6 +52,6 @@ Give player(s) up to 10 additional starting TR as a game handicap.
 ### Allow Undo
 Enable players to undo their first move of each turn (requires refresh).
 ### Fast Mode
-Cannot end turn after one action. (either play 2 actions or pass for the current generation)
+Cannot end turn after one action (either play 2 actions or pass for the current generation).
 ### Set Predefined Game
 Replay a previous game by selecting the game seed.
