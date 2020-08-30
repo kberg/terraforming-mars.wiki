@@ -1,3 +1,7 @@
+## 30 August 2020
+
+* Fix bug where volcanic area labels did not display on Tharsis map
+
 ## 28 August 2020
 
 * Add game option for fast mode
