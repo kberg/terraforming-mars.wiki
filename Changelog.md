@@ -1,5 +1,6 @@
 ## 30 August 2020
 
+* Improve Hired Raiders and Sabotage options to show quantity of resource removed
 * Fix bug where volcanic area labels did not display on Tharsis map
 
 ## 28 August 2020
