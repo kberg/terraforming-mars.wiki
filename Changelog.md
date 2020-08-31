@@ -1,7 +1,10 @@
 ## 31 August 2020
 
-* Improve css for side menu bar
+* Add count for Cities and cards with no tags to Tag Overview
+* Improve CSS for side menu bar
 * Improve Air Raid options to show quantity of resource removed
+* Fix issue with SQLite games getting deleted
+* Fix missing label for Vitor initial action
 
 ## 30 August 2020
 
