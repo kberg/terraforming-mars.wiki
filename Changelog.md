@@ -1,3 +1,8 @@
+## 31 August 2020
+
+* Improve css for side menu bar
+* Improve Air Raid options to show quantity of resource removed
+
 ## 30 August 2020
 
 * Improve Hired Raiders and Sabotage options to show quantity of resource removed
