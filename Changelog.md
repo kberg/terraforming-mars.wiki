@@ -1,6 +1,6 @@
 ## 1 September 2020
 
-* Improve Colony trading UX by showing all options at once
+* Improve Colony trading UX by showing all available options at once
 
 ## 31 August 2020
 
