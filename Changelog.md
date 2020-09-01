@@ -1,3 +1,7 @@
+## 1 September 2020
+
+* Improve Colony trading UX by showing all options at once
+
 ## 31 August 2020
 
 * Add count for Cities and cards with no tags to Tag Overview
