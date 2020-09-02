@@ -1,5 +1,7 @@
 ## 1 September 2020
 
+* Add Colony count to Tag Overview
+* Improve UX for Preferences panel
 * Improve Colony trading UX by showing all available options at once
 
 ## 31 August 2020
