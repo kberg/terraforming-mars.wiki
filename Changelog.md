@@ -1,6 +1,7 @@
 ## 3 September 2020
 
 * Add Influence count to Tag Overview
+* Improve readability of tile placement positions in game log
 
 ## 2 September 2020
 
