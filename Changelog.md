@@ -1,3 +1,7 @@
+## 4 September 2020
+
+* Implement feature to blacklist selected cards during game creation
+
 ## 3 September 2020
 
 * Add Influence count to Tag Overview
