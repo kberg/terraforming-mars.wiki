@@ -1,3 +1,7 @@
+## 3 September 2020
+
+* Add Influence count to Tag Overview
+
 ## 2 September 2020
 
 * Add Colony count to Tag Overview
