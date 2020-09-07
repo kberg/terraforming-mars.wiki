@@ -1,3 +1,7 @@
+## 7 September 2020
+
+* Add game option to remove negative Global Events
+
 ## 4 September 2020
 
 * Implement feature to blacklist selected cards during game creation
