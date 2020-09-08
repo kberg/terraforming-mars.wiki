@@ -1,3 +1,7 @@
+## 8 September 2020
+
+* Fix bug where Initial draft cards were always passed in the same direction
+
 ## 7 September 2020
 
 * Add game option to remove negative Global Events
