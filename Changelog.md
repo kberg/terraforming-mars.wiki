@@ -1,3 +1,7 @@
+## 9 September 2020
+
+* Fix bug where neutral tile placement on Hellas South pole breaks solo mode setup
+
 ## 8 September 2020
 
 * Fix bug where Initial draft cards were always passed in the same direction
