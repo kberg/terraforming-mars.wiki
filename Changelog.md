@@ -1,3 +1,7 @@
+## 11 September 2020
+
+* Add solo game ID to game log
+
 ## 9 September 2020
 
 * Fix bug where neutral tile placement on Hellas South pole breaks solo mode setup
