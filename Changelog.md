@@ -1,3 +1,9 @@
+## 15 September 2020
+
+* Add display for number of cards in hand
+* Fix bug with counting influence in dominant party
+* Fix bug with solo seeded games always lasting 14 generations
+
 ## 11 September 2020
 
 * Add solo game ID to game log
