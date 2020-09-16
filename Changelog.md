@@ -1,8 +1,16 @@
+## 16 September 2020
+
+* Implement synergy matrix for random milestones/awards
+
 ## 15 September 2020
 
 * Add display for number of cards in hand
 * Fix bug with counting influence in dominant party
 * Fix bug with solo seeded games always lasting 14 generations
+
+## 14 September 2020
+
+* Update to new UI for player info tabs
 
 ## 11 September 2020
 
