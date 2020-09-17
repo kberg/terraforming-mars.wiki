@@ -1,5 +1,11 @@
+## 17 September 2020
+
+* Add a "MAX" button for actions that require amount selection
+* Add a preference option to play a sound when it is your turn
+
 ## 16 September 2020
 
+* Improve display of current generation marker
 * Implement synergy matrix for random milestones/awards
 
 ## 15 September 2020
