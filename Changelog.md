@@ -1,3 +1,8 @@
+## 18 September 2020
+
+* Auto select target to add resources to if there is only one choice
+* Fix a bug where Venus cities could not be placed for solo seed predefined games
+
 ## 17 September 2020
 
 * Add a "MAX" button for actions that require amount selection
