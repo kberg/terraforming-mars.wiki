@@ -1,3 +1,11 @@
+## 20 September 2020
+
+* Enable players to see their own VP even if real-time VP option is disabled
+
+## 19 September 2020
+
+* Improve UI for all colony selection actions
+
 ## 18 September 2020
 
 * Auto select target to add resources to if there is only one choice
