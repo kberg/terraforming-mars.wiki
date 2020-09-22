@@ -1,3 +1,8 @@
+## 21 September 2020
+
+* Reveal milestones, awards and board by default
+* Fix Pharmacy Union science card draw timing
+
 ## 20 September 2020
 
 * Enable players to see their own VP even if real-time VP option is disabled
