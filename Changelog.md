@@ -1,3 +1,9 @@
+## 23 September 2020
+
+* Move backlog above player Actions menu
+* Resize action buttons to be larger and colony tiles to be smaller
+* Fix bug where Generalist was claimable at game start when playing without Corporate Era
+
 ## 21 September 2020
 
 * Reveal milestones, awards and board by default
