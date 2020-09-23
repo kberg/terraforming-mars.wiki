@@ -1,5 +1,6 @@
 ## 23 September 2020
 
+* Add log for Robinson Industries action
 * Move backlog above player Actions menu
 * Resize action buttons to be larger and colony tiles to be smaller
 * Fix bug where Generalist was claimable at game start when playing without Corporate Era
