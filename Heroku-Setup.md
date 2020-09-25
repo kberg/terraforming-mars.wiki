@@ -10,12 +10,15 @@
 9. `heroku create [app name]` ([app name] is whatever you want to call your server. The server will eventually be `[app name].herokuapp.com`, and the git repo will be  `https://git.heroku.com/[app name].git`.)
 10. `git push heroku master`
 
-(If you want to push from another branch, use `branch:master` (ref)[https://devcenter.heroku.com/articles/git#deploying-from-a-branch-besides-master]
+(If you want to push from another branch, use `branch:master` [ref](https://devcenter.heroku.com/articles/git#deploying-from-a-branch-besides-master))
 
 # To update
 1. `cd` to the inside of terraforming-mars folder
 2. `git pull`
 3. `git push heroku master`
+
+# About https
+By default Heroku's apps use the http protocol, and that's probably not good if you plan to share the link. Follow the instructions at on [README.md](../../#https) to set up https.
 
 # To set up a database for game seeds
 The free Heroku server falls asleep after 20-30 minutes of inactivity. You can set up a database to contain seeds from previously played games. Without setting this up, the seeds will be wiped after Heroku server goes to sleep. This instruction is from 13and3.
