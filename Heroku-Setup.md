@@ -7,8 +7,10 @@
 6. `cd terraforming-mars`
 7. `heroku login`
 8. Enter your Heroku credentials
-9. `heroku create [app name]` ([app name] is whatever you want to call your server. The server will eventually be [app name].herokuapp.com.)
+9. `heroku create [app name]` ([app name] is whatever you want to call your server. The server will eventually be `[app name].herokuapp.com`, and the git repo will be  `https://git.heroku.com/[app name].git`.)
 10. `git push heroku master`
+
+(If you want to push from another branch, use `branch:master` (ref)[https://devcenter.heroku.com/articles/git#deploying-from-a-branch-besides-master]
 
 # To update
 1. `cd` to the inside of terraforming-mars folder
