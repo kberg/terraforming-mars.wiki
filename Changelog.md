@@ -1,3 +1,8 @@
+## 25 September 2020
+
+* Improve mobile UX: Width can now fit 4 cards
+* Add fanmade Community corporations
+
 ## 23 September 2020
 
 * Add log for Robinson Industries action
