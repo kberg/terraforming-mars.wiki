@@ -1,7 +1,7 @@
 ## 25 September 2020
 
 * Improve mobile UX: Width can now fit 4 cards
-* Add fanmade Community corporations
+* Add 4 fanmade Community corporations
 
 ## 23 September 2020
 
