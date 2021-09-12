@@ -4,7 +4,7 @@ The Pathfinders fan expansion is under development here, but and if you want to 
 
 But keep a few things in mind:
 
-* The complete expansion contains 76 project cards, corporation cards, preludes, and Global events. As of now 37 project cards are complete, and they're the simpler ones.
+* Of all the Pathfinders cards, this project has 37 project cards only. They're the simpler ones. The complete expansion contains 76 project cards, corporation cards, preludes, and Global events.
 * There are no tests, and not every card that I've written has been fully manually tested.
 * If the server remains unused for 30 minutes, it will go down, taking all data with it.
 * Arabia Terra has been minimally vetted, and the combined spaces, and space bonuses, seem to work.
