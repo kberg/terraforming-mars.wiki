@@ -4,7 +4,7 @@ Even if you understand the expansion, please read the **Before you play** sectio
 
 ![image](https://user-images.githubusercontent.com/413481/133340117-4203d6b3-b390-4f6a-a012-9cc34b9f87b9.png)
 
-The expansion provides three expansions of which two are provided:
+The expansion provides three changes. Only two have been made available.
 
 ### Virtual placement/Venus scale bonuses
 Because there’s no actual Venus map, and thus no placement bonuses, additional incentive to push terraforming of Venus is introduced. Every step, beyond 16% provides subtype of wild resource, basic wild resource unit for player who increased it (wild resource icon with colour-checked rectangle). Basic wild resource is limited to basic 6 resources (Money, Steel, Titanium, Plants, Energy or Heat). Final, 30% step provides plain wild resource in addition to basic wild resource.
