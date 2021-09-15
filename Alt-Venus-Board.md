@@ -22,4 +22,4 @@ Two recommendations:
 
 1. I don't recommend using the Alt Venus Board with Mandatory Venus Terraforming. In fact, playing without mandatory terraforming puts an additional pressure, and more interesting decision options.
 
-2. There is a peculiar bit of UI when gaining the last Venus scale bonus. The UI will start by offering you the wild bonus
+2. There is a peculiar bit of UI when gaining the last Venus scale bonus. The UI will start by offering you the wild bonus, which you can use to gain the standard resource or a resource on any card. Only after you confirm that will you have the option to gain your remaining standard resource. So the first time you get to 30%, it might be confusing. Let me know if the wording is clear in the UI.
