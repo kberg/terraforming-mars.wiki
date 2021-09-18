@@ -12,6 +12,8 @@ But keep a few things in mind:
 
 * While the game is Moon compatible, and there are designed planetary tracks out there that take the Moon into account, they're not consistent with the original map, and I very much want to limit when I get into tweaking others' designs. I'm not yet sure how to provide a good experience regardless of which other expansions you include.
 
+
+
 ### When will it be done? When will the code be available?
 
 Once I have a fuller card library and tests to go with it, and those will take *time*.
@@ -46,3 +48,8 @@ These cards will probably never make it in.
 * Last Resort Ingenuity: Introduces complicated payment rules.
 * Crashlanding: Has particularly complicated adjacency rules.
 * SpecializedSettlement: Hard to make compatible with Robotic Workforce
+
+## Bugs:
+
+* All planetary track start at 1 not on ZERO.
+* Martian Culture does not trigger third communication center.
