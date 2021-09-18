@@ -21,3 +21,28 @@ I cannot imagine this will be ready for any kind of alpha release until December
 ### What do I want from you?
 
 Feedback! What works? What stinks? What could be better?
+
+## Status
+
+### Project cards:
+
+16 project cards unimplemented:
+
+These cards will probably eventually make it in.
+* Wetlands: needs a new tile.
+* Geological Expedition: Doable, just needs some careful coding and tests.
+* Private Security: This card protects resources. I'll get to it.
+* Botanical Experience: This is doable, but pretty tricky. It has some "automatic behavior" that is hard to get right, as I'm seeing already with another Pathfinders card with automatic behavior.
+* Huygens Observatory: Tricky, but I think I can do it.
+* Coordinated Raid: Jut a matter of time.
+* Red City: This has interesting rules about greenery spaces. I think it won't be hard, but I just need to focus on it.
+
+These cards _might_ make it in if it's not too disruptive:
+* Think Tank: Introduces complicated requirements rules.
+* Curiosity Labs: Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
+
+These cards will probably never make it in.
+* Martian Transhipment Station: Has a particularly complicated effect.
+* Last Resort Ingenuity: Introduces complicated payment rules.
+* Crashlanding: Has particularly complicated adjacency rules.
+* SpecializedSettlement: Hard to make compatible with Robotic Workforce
