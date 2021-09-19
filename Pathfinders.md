@@ -4,7 +4,7 @@ The Pathfinders fan expansion is under development here, but and if you want to 
 
 But keep a few things in mind:
 
-* This implementation includes 60 of the 76 project cards, and none of the corporation cards, preludes, and Global events. See below for the project cards not yet included.
+* This implementation includes 60 of the 76 project cards, 10 of the 16 preludes, but no corporation cards and Global events. See below for the project cards not yet included.
 * There are no tests, and not every card that I've written has been fully manually tested.
 * If the server remains unused for 30 minutes, it will go down, taking all data with it.
 * Arabia Terra has been minimally vetted, and the combined spaces, and space bonuses, seem to work.
@@ -51,5 +51,4 @@ These cards will probably never make it in.
 
 ## Bugs:
 
-* All planetary track start at 1 not on ZERO.
 * Martian Culture does not trigger third communication center.
