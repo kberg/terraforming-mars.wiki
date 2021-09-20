@@ -49,3 +49,4 @@ These cards will probably never make it in.
 ## Bugs:
 
 * Martian Culture does not trigger third communication center.
+* Arabia Terra is lacking the data and science resource grants.
