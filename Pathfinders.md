@@ -54,12 +54,7 @@ These cards will probably never make it in.
 * I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
 * Map 2 floater placement bonus only gave me one floater
 * venus track: step11 giving a floater to the player does not work
-* Terraforming Control Station:
-  * does not give also Venus and Mars -2 discount :frowning:
-  ```   :clock2:Simon used TERRAFORMING CONTROL STATION action
-  message: ${0} spent 1 steel and 1 energy to gain 3 plants., ()
-  Simon: it shoudl not have an action :stuck_out_tongue: and it did cost me dearly
-  Simon: it gave me 3 plants, lol``` 
+
 FR:
 * Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
 
