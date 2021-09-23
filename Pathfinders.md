@@ -49,3 +49,29 @@ These cards will probably never make it in.
 
 * Martian Culture does not trigger third communication center.
 * Arabia Terra is lacking the data and science resource grants.
+* Crew Training gave neither money or tags, it did move two steps on the Pathfinder track though, 
+*   Crew Training does not work at all - no mc pro tags given -imo it gave 2 tr instead
+* Pollinators is not working. I can not add animals with an action to this card
+* I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
+* Map 2 floater placement bonus only gave me one floater
+* venus track: step11 giving a floater to the player does not work
+
+```
+
+Dyson : it does not have an action - pay 2 ti to raise energy prod
+  :clock2:Simon used TERRAFORMING CONTROL STATION action
+  message: ${0} spent 1 steel and 1 energy to gain 3 plants., ()
+  Simon: it shoudl not have an action :stuck_out_tongue: and it did cost me dearly
+  Simon: it gave me 3 plants, lol
+
+Simon: TERRAFORMING CONTROL STATION does not give also Venus and Mars -2 discount :frowning:
+ "Dyson Screens": Is indeed a blue card, but your's has no effect or action on it, this action is missing [7:33 AM] Borbarad: "Floater Urbanism": The minus sign in front of the floater is not neceassary and should be remove. Because it is in front of the red action arrow its clear that is the cost for the action, and costs has no minus in front of (see as well "Economic Espionage")
+[8:28 AM] k9: OK thanks!
+[8:29 AM] k9: The new track is so pretty!
+[8:30 AM] Borbarad: I continue :slight_smile: Yes the tracks are very nice. Today in the evening we will play TFM with patfinder again and test them out and the all (new) cards
+] Borbarad: "Kickstarter": There is a delegate icon, this must be deleted! Instead a new icon may be put there for the increase of the tracks!
+[8:34 AM] Borbarad: "Lunar Embassy": This has no mars tag on, it has jovian tag instead. But i would prefer it should have the moon tag instead.
+[8:36 AM] Borbarad: "Public Sponsernd Grant": City-, ? or planetary tags shall not included in the choice, but in the text the text are included not excluded!!! I don't know what is implemented.
+[8:38 AM] Borbarad: "Secret Labs" In my version it has 1 VP(fix) on the card beside the choices. The card should have that 1VP.
+
+```
