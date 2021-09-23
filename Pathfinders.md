@@ -49,8 +49,6 @@ These cards will probably never make it in.
 
 * Martian Culture does not trigger third communication center.
 * Arabia Terra is lacking the data and science resource grants.
-* Crew Training gave neither money or tags, it did move two steps on the Pathfinder track though, 
-*   Crew Training does not work at all - no mc pro tags given -imo it gave 2 tr instead
 * I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
 * Map 2 floater placement bonus only gave me one floater
 * venus track: step11 giving a floater to the player does not work
