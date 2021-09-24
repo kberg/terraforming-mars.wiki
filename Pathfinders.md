@@ -51,6 +51,7 @@ These cards will probably never make it in.
 * Arabia Terra is lacking the data and science resource grants.
 * I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
 * venus track: step11 giving a floater to the player does not work
+* Cyanobacteria doesn't work quite as it says it does.
 
 FR:
 * Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
