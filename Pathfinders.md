@@ -50,8 +50,6 @@ These cards will probably never make it in.
 * I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
 * Cyanobacteria doesn't work quite as it says it does.
 * Upfront draft MC calculation doesn't accurately account for Pathfinder preludes
-* Prefrabrican of Human Habitats city tag rebate doesn't show up in player banner
-* Terraforming Robots gives a log entry to all cards played by that player
 * Ceres Spaceport didn't trigger Jovian PF track
   * I also took three actions the turn I played it
   * Lunar embassy doesn't show up as a tile
