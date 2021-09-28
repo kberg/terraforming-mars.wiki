@@ -48,14 +48,15 @@ These cards will probably never make it in.
 * Martian Culture does not trigger third communication center.
 * Communication Center an some event condition breaks the game. I don't know what to do.
 * I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
-* Cyanobacteria doesn't work quite as it says it does.
 * Upfront draft MC calculation doesn't accurately account for Pathfinder preludes
 * Ceres Spaceport didn't trigger Jovian PF track
   * I also took three actions the turn I played it
   * Lunar embassy doesn't show up as a tile
   * And I still have Ceres Spaceport in my hand
-* Hydrogen Processing Plant gave half energy prod
-* The extra tiles (Ceres Spaceport, etc) don't show up on the score page
+* Terraforming control station discounts do not show up in UI, not sure if they were applied(were applied, they just don't show up in the tags part of the ui) 
+* Museum of early colonisation reqs says "any ocean, city, greenery" But you actually need greenery of your own (might be city too , not sure)
 
 FR:
 * Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
+* In the UI the planetary tracks and log should switch places. I feel like i need to constantly scroll up to check log , not as much with planetary tracks. Might be because i'vve so far only played pf on singleplayer with girnomous handsize, so checking every new card i drew its much faster to check the log than your actual hand.
+
