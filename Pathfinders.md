@@ -49,9 +49,6 @@ These cards will probably never make it in.
 * Communication Center an some event condition breaks the game. I don't know what to do.
 * I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
 * Cyanobacteria doesn't work quite as it says it does.
-
-FR:
-* Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
 * Upfront draft MC calculation doesn't accurately account for Pathfinder preludes
 * Prefrabrican of Human Habitats city tag rebate doesn't show up in player banner
 * Terraforming Robots gives a log entry to all cards played by that player
@@ -61,3 +58,6 @@ FR:
   * And I still have Ceres Spaceport in my hand
 * Hydrogen Processing Plant gave half energy prod
 * The extra tiles (Ceres Spaceport, etc) don't show up on the score page
+
+FR:
+* Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
