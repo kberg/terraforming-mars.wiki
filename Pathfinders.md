@@ -39,7 +39,6 @@ These cards _might_ make it in if it's not too disruptive:
 
 These cards will probably never make it in.
 * Martian Transhipment Station: Has a particularly complicated effect.
-* Last Resort Ingenuity: Introduces complicated payment rules.
 * Crashlanding: Has particularly complicated adjacency rules.
 * SpecializedSettlement: Hard to make compatible with Robotic Workforce
 
