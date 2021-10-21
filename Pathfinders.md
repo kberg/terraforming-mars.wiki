@@ -4,9 +4,9 @@ The Pathfinders fan expansion is under development here, but and if you want to 
 
 But keep a few things in mind:
 
-* This implementation includes 60 of the 76 project cards, 10 of the 16 preludes, but no corporation cards and Global events. See below for the project cards not yet included.
+* This implementation includes 60 of the 76 project cards, 10 of the 16 preludes, but 6 Corporation cards and the Global events. See below for the project cards not yet included.
   * [This is the implementation being used](https://www.dropbox.com/s/9clquiozumkassy/Terraforming%20Mars%20Pathfinders%20Duststorm%20Edition%20ENG.rar?dl=0). The Moon track comes from (TODO)
-* There are no tests, and not every card that I've written has been fully manually tested.
+* There are few tests, and not every card that I've written has been fully manually tested.
 
 * While the game is Moon compatible, and there are designed planetary tracks out there that take the Moon into account, they're not consistent with the original map, and I very much want to limit when I get into tweaking others' designs. I'm not yet sure how to provide a good experience regardless of which other expansions you include.
 
