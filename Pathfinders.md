@@ -1,14 +1,11 @@
 ## Pathfinders
 
-The Pathfinders fan expansion is under development here, but and if you want to get a taste of it, try it here for fun at http://terraforming-mars-kberg.herokuapp.com.
+The Pathfinders fan expansion is under development here, and if you want to get a taste of it, try it here for fun at http://terraforming-mars-kberg.herokuapp.com.
 
 But keep a few things in mind:
 
 * This implementation includes 60 of the 76 project cards, 10 of the 16 preludes, but 6 Corporation cards and the Global events. See below for the project cards not yet included.
   * [This is the implementation being used](https://www.dropbox.com/s/9clquiozumkassy/Terraforming%20Mars%20Pathfinders%20Duststorm%20Edition%20ENG.rar?dl=0). The Moon track comes from (TODO)
-* There are few tests, and not every card that I've written has been fully manually tested.
-
-* While the game is Moon compatible, and there are designed planetary tracks out there that take the Moon into account, they're not consistent with the original map, and I very much want to limit when I get into tweaking others' designs. I'm not yet sure how to provide a good experience regardless of which other expansions you include.
 
 ### When will it be done? When will it be avalable on terraforming-mars.herokuapp.com?
 
@@ -45,16 +42,11 @@ These cards will probably never make it in.
 
 * Martian Culture does not trigger third communication center.
 * Communication Center an some event condition breaks the game. I don't know what to do.
-* I got to place more delegates than my total supply when I got them from the PF track. I had 10 at the end as Septum
-* Upfront draft MC calculation doesn't accurately account for Pathfinder preludes
 * Ceres Spaceport didn't trigger Jovian PF track
   * I also took three actions the turn I played it
   * Lunar embassy doesn't show up as a tile
   * And I still have Ceres Spaceport in my hand
 * Terraforming control station discounts do not show up in UI, not sure if they were applied(were applied, they just don't show up in the tags part of the ui) 
-* Museum of early colonisation reqs says "any ocean, city, greenery" But you actually need greenery of your own (might be city too , not sure)
 
 FR:
 * Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
-* In the UI the planetary tracks and log should switch places. I feel like i need to constantly scroll up to check log , not as much with planetary tracks. Might be because i'vve so far only played pf on singleplayer with girnomous handsize, so checking every new card i drew its much faster to check the log than your actual hand.
-
