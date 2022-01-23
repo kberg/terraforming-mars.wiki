@@ -56,7 +56,7 @@ But keep a few things in mind:
 * ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+)  The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
 
 ## Bugs:
-
+* See official list of bugs at https://github.com/terraforming-mars/terraforming-mars/issues?q=is%3Aissue+is%3Aopen+%5Bpf%5D
 * Martian Culture does not trigger third communication center.
 * Communication Center an some event condition breaks the game. I don't know what to do.
 
