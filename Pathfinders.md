@@ -46,8 +46,8 @@ But keep a few things in mind:
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Planet PR: Looks neat, but tricky, and also a weak card.
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Sistemas Seebeck: Having this card work as both heat and energy seems not possible
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Spire: This is a visualization nightmare.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) GagarinMobileBase: I wish this was easy to add. I love the idea of it driving a vehicle across the surface.
-* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) HabitatMartae: This turns out to be really really tricky. The card is worded different from how wild tags work.
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Gagarin Mobile Base: I wish this was easy to add. I love the idea of driving a vehicle across the surface.
+* ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) Habitat Martae: This turns out to be really really tricky. The card is worded different from how wild tags work.
 * ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+)  Adhai High Orbit Construction: A lot of work.
 
 ### Preludes
