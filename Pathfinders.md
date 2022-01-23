@@ -47,6 +47,11 @@ But keep a few things in mind:
 * [UNLIKELY] HabitatMartae: This turns out to be really really tricky. The card is worded different from how wild tags work.
 * [MAYBE] Adhai High Orbit Construction: A lot of work.
 
+### Preludes
+* [MAYBE] Survey Mission: It would be a lot of viz work, probably a bit complicated, to be honest. But maybe doable.
+* [MAYBE] Consolidation: I love the idea of this card, but it'll be tricky.
+* [MAYBE] The New Space Race: Everything here seems doable, including the first generation ruling party. But, hrm, I'm not so sure.
+
 ## Bugs:
 
 * Martian Culture does not trigger third communication center.
