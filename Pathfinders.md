@@ -1,52 +1,56 @@
 ## Pathfinders
 
-The Pathfinders fan expansion is under development here, and if you want to get a taste of it, try it here for fun at http://terraforming-mars-kberg.herokuapp.com.
+The Pathfinders fan expansion was developed in this repository, and some development notes and details are still  here:
 
 But keep a few things in mind:
 
-* This implementation includes 60 of the 76 project cards, 10 of the 16 preludes, but 6 Corporation cards and the Global events. See below for the project cards not yet included.
-  * [This is the implementation being used](https://www.dropbox.com/s/9clquiozumkassy/Terraforming%20Mars%20Pathfinders%20Duststorm%20Edition%20ENG.rar?dl=0). The Moon track comes from (TODO)
+* This implementation includes
+  * 66 of the 76 project cards
+  * 13 of the 16 preludes
+  * 10 of the 23 Corporation cards
+  * All the Global events.
 
-### When will it be done? When will it be avalable on terraforming-mars.herokuapp.com?
+ See below for the project cards not yet included.
 
-I cannot imagine this will be ready for any kind of alpha release until December at the earliest.
-
-### What do I want from you?
-
-Feedback! What works? What stinks? What could be better?
+* [This is the implementation being used](https://www.dropbox.com/s/9clquiozumkassy/Terraforming%20Mars%20Pathfinders%20Duststorm%20Edition%20ENG.rar?dl=0). The Moon track comes from (TODO)
 
 ## Status
 
 ### Project cards:
 
-16 project cards unimplemented:
+10 project cards unimplemented:
 
-These cards will probably eventually make it in.
-* Wetlands: needs a new tile.
-* Geological Expedition: Doable, just needs some careful coding and tests.
-* Botanical Experience: This is doable, but pretty tricky. It has some "automatic behavior" that is hard to get right, as I'm seeing already with another Pathfinders card with automatic behavior.
-* Huygens Observatory: Tricky, but I think I can do it.
-* Coordinated Raid: Jut a matter of time.
-* Charity Donation: Just a matter of time.
+* [PROBABLY] Communication Center: This is doable, but it has a tricky behavior.
+* [PROBABLY] Botanical Experience: This is doable, but pretty tricky. It has some "automatic behavior" that is hard to get right, as I'm seeing already with another Pathfinders card with automatic behavior.
+* [PROBABLY] Charity Donation: Just a matter of time.
+* [PROBABLY] Oumuamua Type Object Survey: Just a weird card, you know?
+* [MAYBE] Think Tank: Introduces complicated requirements rules.
+* [MAYBE] Curiosity Labs: Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
+* [MAYBE] Crashlanding: Has particularly complicated adjacency rules.
+* [UNLIKELY] Martian Transhipment Station: Has a particularly complicated effect.
+* [UNLIKELY] Specialized Settlement: Hard to make compatible with Robotic Workforce
+* [UNLIKELY] Gateway Station: Wow, a board space outside the map grid? Don't expect it. I mean, it's doable, but I'm not putting that kind of stress on the rest of the game.
 
-These cards _might_ make it in if it's not too disruptive:
-* Think Tank: Introduces complicated requirements rules.
-* Curiosity Labs: Making the app support one care with two resource types is nearly impossible. (MAYBE I can do it with a proxy card.)
-* Crashlanding: Has particularly complicated adjacency rules.
+### Corp cards:
 
-These cards will probably never make it in.
-* Martian Transhipment Station: Has a particularly complicated effect.
-* SpecializedSettlement: Hard to make compatible with Robotic Workforce
+* [PROBABLY] BioSol: Just a matter of time.
+* [PROBABLY] MindSetMars
+* [MAYBE] MarsMaths: Nothing here is terribly complicated, but it's also not so simple.
+* [MAYBE] SolBank: Spending resources like this isn't that easily centralized.
+* [MAYBE] Aurorai: Soylent Seedling Systems made it possible for a customized resource discounting standard projects.
+* [MAYBE] OdysseyEffect: Cool card. Not sure how the viz will work.
+* [MAYBE] MarsFrontierAlliance: Card viz might be tricky, but it's doable.
+* [UNLIKELY] Planet PR: Looks neat, but tricky, and also a weak card.
+* [UNLIKELY] Sistemas Seebeck: Having this card work as both heat and energy seems not possible
+* [UNLIKELY] Spire: This is a visualization nightmare.
+* [UNLIKELY] GagarinMobileBase: I wish this was easy to add. I love the idea of it driving a vehicle across the surface.
+* [UNLIKELY] HabitatMartae: This turns out to be really really tricky. The card is worded different from how wild tags work.
+* [MAYBE] Adhai High Orbit Construction: A lot of work.
 
 ## Bugs:
 
 * Martian Culture does not trigger third communication center.
 * Communication Center an some event condition breaks the game. I don't know what to do.
-* Ceres Spaceport didn't trigger Jovian PF track
-  * I also took three actions the turn I played it
-  * Lunar embassy doesn't show up as a tile
-  * And I still have Ceres Spaceport in my hand
-* Terraforming control station discounts do not show up in UI, not sure if they were applied(were applied, they just don't show up in the tags part of the ui) 
 
 FR:
 * Consider replacing Lunar Embassy's tags so it includes a Moon tag (replace the Earth tag?)
