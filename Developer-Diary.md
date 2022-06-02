@@ -2,6 +2,22 @@
 
 An infrequently-updated set of posts
 
+## 2022-06-02
+
+I've really been almost exclusively focusing on database API, which means that you'll see very few features for a while. It does seem that I broke undo, and I really need to prioritize fixing it. I will. It's just something I know so little about, and I'd rather just kill it for now. :D
+
+### Database
+
+I've been changing and updating the API, and generating a couple of tests in the process. Here's what I've come to understand:
+
+1. A game is _completely eliminated_ from the server after 10 days. You can't even clone it. There are good reasons to host your own server. This is one of them.
+
+2. Logs seem to take up about 30% of the `games` table. I had expected it to be much more. For reasons I won't go into, about half the log entries are duplicates, so a logs optimization would still only remove about 15% storage. Not the 80% drop I was hoping for. So even if we focus on significantly droping logs, it won't make a meaningful difference.
+
+### Card help
+
+I added a new feature which turned out to be dead simple if I didn't care about internationalization or good UI. It's the new help icon. It could open a deluge of questions and options, so one thing at a time.
+
 ## 2022-05-29
 
 Happy Memorial Day weekend in America! I wanted to throw out a couple of updates.
