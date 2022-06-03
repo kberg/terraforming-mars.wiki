@@ -18,6 +18,10 @@ I've been changing and updating the API, and generating a couple of tests in the
 
 I added a new feature which turned out to be dead simple if I didn't care about internationalization or good UI. It's the new help icon. It could open a deluge of questions and options, so one thing at a time.
 
+### Aridor
+
+There was recent issue with Aridor; it was totally broken. I found the source of that break finally. Kind of embarrassing poor code on my part. But, it's fixed. What a relief.
+
 ## 2022-05-29
 
 Happy Memorial Day weekend in America! I wanted to throw out a couple of updates.
