@@ -2,7 +2,7 @@
 
 An infrequently-updated set of posts
 
-## 2022-08-15
+## 2022-08-15 How to implement Undo. (Hint: it's _hard_)
 
 It’s beginning to become clear just how difficult a fine-grained undo will be to implement.
 
