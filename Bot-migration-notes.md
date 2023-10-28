@@ -6,3 +6,11 @@ I created a new local git repo
 4. I tweaked a little code but undid as much of it as I could remember so I could...
 5. `git init; git commit -a`
 6. Removing declarations from the pylon files that cross with lib.dom.
+7. Added these two lines to every file
+
+```
+/// <reference path="../pylon/lib.pylon.d.ts" />
+/// <reference path="../pylon/lib.pylon.discord.d.ts" />
+```
+
+with the `..` replaced with other prefixes as necessary.
